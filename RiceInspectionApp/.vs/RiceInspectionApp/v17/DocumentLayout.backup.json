@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\test\\api\\RiceInspectionApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|d:\\test\\api\\riceinspectionapp\\riceinspectionapp\\controllers\\inspectionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|solutionrelative:riceinspectionapp\\controllers\\inspectionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|d:\\test\\api\\riceinspectionapp\\riceinspectionapp\\models\\inspectionsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|solutionrelative:riceinspectionapp\\models\\inspectionsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|d:\\test\\api\\riceinspectionapp\\riceinspectionapp\\controllers\\standardcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|solutionrelative:riceinspectionapp\\controllers\\standardcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|d:\\test\\api\\riceinspectionapp\\riceinspectionapp\\services\\mongodbgenericservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|solutionrelative:riceinspectionapp\\services\\mongodbgenericservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|d:\\test\\api\\riceinspectionapp\\riceinspectionapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|solutionrelative:riceinspectionapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|d:\\test\\api\\riceinspectionapp\\riceinspectionapp\\models\\standardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|solutionrelative:riceinspectionapp\\models\\standardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|d:\\test\\api\\riceinspectionapp\\riceinspectionapp\\models\\ricemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|solutionrelative:riceinspectionapp\\models\\ricemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|d:\\test\\api\\riceinspectionapp\\riceinspectionapp\\services\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|solutionrelative:riceinspectionapp\\services\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|d:\\test\\api\\riceinspectionapp\\riceinspectionapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|solutionrelative:riceinspectionapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|d:\\test\\api\\riceinspectionapp\\riceinspectionapp\\riceinspectionapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D7748905-E895-4998-9E9C-57FEC31C6C06}|RiceInspectionApp\\RiceInspectionApp.csproj|solutionrelative:riceinspectionapp\\riceinspectionapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RiceModel.cs",
+              "DocumentMoniker": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Models\\RiceModel.cs",
+              "RelativeDocumentMoniker": "RiceInspectionApp\\Models\\RiceModel.cs",
+              "ToolTip": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Models\\RiceModel.cs",
+              "RelativeToolTip": "RiceInspectionApp\\Models\\RiceModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:36:22.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InspectionsController.cs",
+              "DocumentMoniker": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Controllers\\InspectionsController.cs",
+              "RelativeDocumentMoniker": "RiceInspectionApp\\Controllers\\InspectionsController.cs",
+              "ToolTip": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Controllers\\InspectionsController.cs",
+              "RelativeToolTip": "RiceInspectionApp\\Controllers\\InspectionsController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAYwFcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:42:20.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InspectionsModel.cs",
+              "DocumentMoniker": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Models\\InspectionsModel.cs",
+              "RelativeDocumentMoniker": "RiceInspectionApp\\Models\\InspectionsModel.cs",
+              "ToolTip": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Models\\InspectionsModel.cs",
+              "RelativeToolTip": "RiceInspectionApp\\Models\\InspectionsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:40:12.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MongoDbGenericService.cs",
+              "DocumentMoniker": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Services\\MongoDbGenericService.cs",
+              "RelativeDocumentMoniker": "RiceInspectionApp\\Services\\MongoDbGenericService.cs",
+              "ToolTip": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Services\\MongoDbGenericService.cs",
+              "RelativeToolTip": "RiceInspectionApp\\Services\\MongoDbGenericService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAewB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:36:33.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Program.cs",
+              "RelativeDocumentMoniker": "RiceInspectionApp\\Program.cs",
+              "ToolTip": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Program.cs",
+              "RelativeToolTip": "RiceInspectionApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:14:52.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StandardController .cs",
+              "DocumentMoniker": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Controllers\\StandardController .cs",
+              "RelativeDocumentMoniker": "RiceInspectionApp\\Controllers\\StandardController .cs",
+              "ToolTip": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Controllers\\StandardController .cs",
+              "RelativeToolTip": "RiceInspectionApp\\Controllers\\StandardController .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:12:13.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StandardModel.cs",
+              "DocumentMoniker": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Models\\StandardModel.cs",
+              "RelativeDocumentMoniker": "RiceInspectionApp\\Models\\StandardModel.cs",
+              "ToolTip": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Models\\StandardModel.cs",
+              "RelativeToolTip": "RiceInspectionApp\\Models\\StandardModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwCYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:09:19.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Services.cs",
+              "DocumentMoniker": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Services\\Services.cs",
+              "RelativeDocumentMoniker": "RiceInspectionApp\\Services\\Services.cs",
+              "ToolTip": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\Services\\Services.cs",
+              "RelativeToolTip": "RiceInspectionApp\\Services\\Services.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA7wCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:21:45.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\appsettings.json",
+              "RelativeDocumentMoniker": "RiceInspectionApp\\appsettings.json",
+              "ToolTip": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\appsettings.json",
+              "RelativeToolTip": "RiceInspectionApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T03:17:13.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RiceInspectionApp",
+              "DocumentMoniker": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\RiceInspectionApp.csproj",
+              "RelativeDocumentMoniker": "RiceInspectionApp\\RiceInspectionApp.csproj",
+              "ToolTip": "D:\\test\\api\\RiceInspectionApp\\RiceInspectionApp\\RiceInspectionApp.csproj",
+              "RelativeToolTip": "RiceInspectionApp\\RiceInspectionApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-25T03:14:46.883Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

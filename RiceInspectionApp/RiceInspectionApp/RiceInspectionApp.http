@@ -1,0 +1,6 @@
+@RiceInspectionApp_HostAddress = http://localhost:5122
+
+GET {{RiceInspectionApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
